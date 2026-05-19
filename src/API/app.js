@@ -1,0 +1,1 @@
+export const baseUrl = "https://notes-app-backend-0bre.onrender.com"
